@@ -1,0 +1,4 @@
+#!/bin/sh
+# コミットの前に precheck.py を動かし、問題があればコミットを止める
+# 有効にする: git config core.hooksPath .githooks
+if python3 -c "" 2>/dev/null; then exec python3 precheck.py; else exec python precheck.py; fi

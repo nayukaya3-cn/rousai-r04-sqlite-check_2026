@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "options": { "cwd": "${workspaceFolder}", "env": { "PYTHONUTF8": "1" } },
+  "tasks": [
+    {
+      "label": "1. データを取り込む（rousai.db を作る）",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["build_db.py"],
+      "problemMatcher": []
+    },
+    {
+      "label": "2. すべて実行して検証する",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["check.py"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "3. 開いているSQLだけ実行する",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["check.py", "${file}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "4. 検証が見逃さないかを試す（約2分）",
+      "type": "process",
+      "command": "python3",
+      "windows": { "command": "python" },
+      "args": ["check.py", "--self-test"],
+      "problemMatcher": []
+    }
+  ]
+}

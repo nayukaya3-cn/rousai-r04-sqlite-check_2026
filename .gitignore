@@ -1,0 +1,26 @@
+# 既定ですべて除外し、公開してよいものだけを下で許可する（許可リスト方式）
+# 個票データ（Excel・CSV・db）は、どんな名前で置いても GitHub に上がらない
+*
+!.gitignore
+!README.md
+!SECURITY.md
+!TRACE.md
+!build_db.py
+!check.py
+!precheck.py
+!.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+!.githooks/
+!.githooks/pre-commit
+!sql/
+!sql/*.sql
+!trace/
+!trace/*.sql
+!expected/
+!expected/expected.csv
+!expected/official.csv
+!results/
+!results/results_full.md
+!results/verify_full.csv

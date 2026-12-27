@@ -1,0 +1,6 @@
+{
+  "files.encoding": "utf8",
+  "files.associations": { "*.sql": "sql" },
+  "sqlite.recordsPerPage": 100,
+  "task.allowAutomaticTasks": "off"
+}
